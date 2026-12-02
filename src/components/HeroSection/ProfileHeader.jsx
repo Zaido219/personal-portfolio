@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { ReflectedGlow } from "./../Shared/Glow";
 import { useTheme } from "../../hooks/useTheme";
-import myPfp from "../../../public/images/my_pfp_new.jpg";
-import myPfpDark from "../../../public/images/pfp/graduation-headshot-formal.jpg";
+import myPfp from "../../../public/images/my_pfp_new.webp";
+import myPfpDark from "../../../public/images/pfp/graduation-headshot-formal.webp";
 import myLogo from "../../../public/myLogo.png";
 import myResume from "../../../public/files/JOHN PHILLIP MALBAS - RESUME.pdf"
 
@@ -276,7 +276,7 @@ export const HeroSection = () => {
         </div>
 
         <div className="flex-1 flex justify-center md:justify-end w-full">
-          <div className="relative w-full max-w-sm aspect-square group">
+          <div className="relative w-full max-w-md aspect-square group -translate-x-[10px]">
             <div
               aria-hidden="true"
               className="absolute -inset-1 sm:-inset-2 rounded-3xl bg-gradient-to-tr from-sunset-deep via-sunset-bright to-sunset-amber opacity-30 dark:opacity-40 blur-2xl transition duration-500 group-hover:opacity-60 dark:group-hover:opacity-70 group-hover:blur-3xl"

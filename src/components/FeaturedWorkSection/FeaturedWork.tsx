@@ -38,7 +38,7 @@ export const FeaturedWorkSection: React.FC = () => {
       {/* Section Title */}
       <SectionHeader
         title="Featured Work"
-        description="Hello there! My name is John Phillip Lor Malbas, but most of my friends simply call me Lor. I've always been passionate about learning, and this is how I got here."
+        description="Most of what I know, I learned by building it. Here are the projects where I put that to work."
       />
 
       {/* 12-Column Responsive Layout */}
