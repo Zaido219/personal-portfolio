@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { ReflectedGlow } from "./../Shared/Glow";
 import { useTheme } from "../../hooks/useTheme";
-import myPfp from "../../../public/images/my_pfp_new.jpg";
-import myPfpDark from "../../../public/images/pfp/graduation-headshot-formal.jpg";
+import myPfp from "../../../public/images/my_pfp_new.webp";
+import myPfpDark from "../../../public/images/pfp/graduation-headshot-formal.webp";
 import myLogo from "../../../public/myLogo.png";
 import myResume from "../../../public/files/JOHN PHILLIP MALBAS - RESUME.pdf"
 
